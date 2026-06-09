@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="ABOUT GRADY placeholder">
+  <defs>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f1dfbd"/>
+      <stop offset="45%" stop-color="#d8bd8c"/>
+      <stop offset="100%" stop-color="#b48955"/>
+    </linearGradient>
+    <radialGradient id="sky" cx="72%" cy="12%" r="72%">
+      <stop offset="0%" stop-color="#87a7b4" stop-opacity=".55"/>
+      <stop offset="42%" stop-color="#313f28" stop-opacity=".82"/>
+      <stop offset="100%" stop-color="#1a2416"/>
+    </radialGradient>
+    <pattern id="grain" width="120" height="120" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="18" r="2" fill="#1a1208" opacity=".09"/>
+      <circle cx="48" cy="72" r="1.4" fill="#1a1208" opacity=".08"/>
+      <circle cx="90" cy="28" r="1.8" fill="#fff6dc" opacity=".08"/>
+      <path d="M0 90 C30 75 60 110 120 82" fill="none" stroke="#1a1208" stroke-opacity=".045" stroke-width="3"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1100" fill="url(#paper)"/>
+  <rect x="52" y="52" width="1496" height="996" rx="36" fill="url(#sky)" stroke="#56381e" stroke-opacity=".28" stroke-width="9"/>
+  <rect x="52" y="52" width="1496" height="996" rx="36" fill="url(#grain)"/>
+
+  <circle cx="1215" cy="245" r="92" fill="#d49a45" opacity=".8"/>
+  <circle cx="1215" cy="245" r="122" fill="none" stroke="#f5e7c8" stroke-opacity=".34" stroke-width="8"/>
+
+  <g fill="#11170f" opacity=".72">
+    <path d="M54 883 L230 600 L390 883 Z"/>
+    <path d="M250 887 L455 525 L660 887 Z"/>
+    <path d="M900 887 L1090 585 L1260 887 Z"/>
+    <path d="M1120 900 L1360 495 L1550 900 Z"/>
+  </g>
+
+  <g transform="translate(560 300)">
+    <rect x="-50" y="95" width="585" height="330" rx="54" fill="#11170f" opacity=".62" stroke="#f7ead0" stroke-opacity=".35" stroke-width="8"/>
+    <rect x="90" y="20" width="170" height="95" rx="22" fill="#11170f" opacity=".64" stroke="#f7ead0" stroke-opacity=".25" stroke-width="6"/>
+    <circle cx="245" cy="260" r="122" fill="none" stroke="#f7ead0" stroke-opacity=".72" stroke-width="24"/>
+    <circle cx="245" cy="260" r="55" fill="#f7ead0" opacity=".15"/>
+    <path d="M35 427 C165 335 222 372 290 310 C355 380 437 317 520 410" fill="none" stroke="#d49a45" stroke-opacity=".86" stroke-width="13" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#f7ead0" opacity=".9">
+    <circle cx="220" cy="165" r="6"/><circle cx="310" cy="245" r="4"/><circle cx="1450" cy="180" r="5"/>
+    <path d="M395 128 l10 26 27 8 -25 12 -2 28 -18 -22 -28 6 15 -24 -14 -25 28 8z"/>
+    <path d="M1390 326 l7 18 19 5 -17 9 -1 20 -13 -15 -19 4 10 -17 -9 -17 19 5z"/>
+  </g>
+
+  <text x="112" y="215" font-family="Georgia, serif" font-size="78" fill="#f7ead0" letter-spacing="-2">ABOUT GRADY</text>
+  <text x="116" y="287" font-family="Arial, sans-serif" font-size="27" fill="#d49a45" letter-spacing="7">PLACEHOLDER PORTRAIT</text>
+</svg>

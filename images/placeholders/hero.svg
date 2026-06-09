@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100">
+  <defs>
+    <radialGradient id="glow" cx="72%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#d7b46d" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#d7b46d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rings" width="240" height="240" patternUnits="userSpaceOnUse">
+      <circle cx="120" cy="120" r="24" fill="none" stroke="#f4ead8" stroke-opacity=".12" stroke-width="4"/>
+      <circle cx="120" cy="120" r="58" fill="none" stroke="#f4ead8" stroke-opacity=".08" stroke-width="4"/>
+      <circle cx="120" cy="120" r="98" fill="none" stroke="#f4ead8" stroke-opacity=".06" stroke-width="4"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1100" fill="#10190f"/>
+  <rect width="1600" height="1100" fill="url(#glow)"/>
+  <rect width="1600" height="1100" fill="url(#rings)"/>
+  <path d="M0 910 L150 650 L300 910 Z M180 930 L360 560 L545 930 Z M1060 930 L1230 580 L1410 930 Z M1280 940 L1470 490 L1660 940 Z" fill="#081008" opacity=".42"/>
+  <circle cx="805" cy="420" r="150" fill="none" stroke="#f4ead8" stroke-opacity=".55" stroke-width="18"/>
+  <rect x="565" y="285" width="480" height="300" rx="48" fill="#081008" opacity=".42" stroke="#f4ead8" stroke-opacity=".22"/>
+  <circle cx="805" cy="435" r="82" fill="none" stroke="#f4ead8" stroke-opacity=".7" stroke-width="18"/>
+  <text x="80" y="895" font-family="Georgia, serif" font-size="88" fill="#f4ead8" letter-spacing="2">NYA CREATIVE STUDIOS</text>
+  <text x="86" y="960" font-family="Arial, sans-serif" font-size="34" fill="#d7b46d" letter-spacing="7">PHOTO • VIDEO • CONTENT</text>
+</svg>
